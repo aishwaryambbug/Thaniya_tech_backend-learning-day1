@@ -1,0 +1,14 @@
+{
+  "name": "day1-backend",
+  "version": "1.0.0",
+  "description": "Backend learning project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "aishu",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
